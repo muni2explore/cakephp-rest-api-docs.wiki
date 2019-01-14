@@ -6,6 +6,13 @@ composer create-project --prefer-dist cakephp/app PROJECT_NAME
 
 Now go to config directory and .env.default to .env file. Now keep all your configuration related stuff here.
 
+```php
+export DB_HOST="localhost"
+export DB_NAME="autocomplete"
+export DB_USERNAME="root"
+export DB_PASSWORD="mysql"
+```
+
 ## Load .env file to your application 
 
 Now go to config directory and open bootstrap.php file, and uncomment the following lines of scripts
